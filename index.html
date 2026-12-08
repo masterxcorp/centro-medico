@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Centro Médico Alma en Pichilemu. Atención integral para ti y tu familia: Medicina General, Kinesiología, Fonoaudiología, Matrona, Nutrición, Psicología y más.">
+  <title>Centro Médico Alma | Salud Integral en Pichilemu</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    :root {
+      --alma-primary: #0a365c;
+      --alma-primary-hover: #072744;
+      --alma-secondary: #0e7c7b;
+      --alma-secondary-soft: rgba(14, 124, 123, 0.12);
+      --alma-accent: #2b8cbe;
+      --alma-surface: #ffffff;
+      --alma-surface-alt: #f4f8fb;
+      --alma-border: #dce6ef;
+      --alma-text-main: #1b2a38;
+      --alma-text-muted: #526577;
+      --alma-shadow: 0 10px 30px rgba(10, 54, 92, 0.07);
+      --alma-shadow-hover: 0 16px 36px rgba(10, 54, 92, 0.13);
+    }
+
+    [data-bs-theme="dark"] {
+      --alma-primary: #4da3ff;
+      --alma-primary-hover: #75b8ff;
+      --alma-secondary: #2ec4b6;
+      --alma-secondary-soft: rgba(46, 196, 182, 0.15);
+      --alma-accent: #56cfe1;
+      --alma-surface: #111923;
+      --alma-surface-alt: #0b1118;
+      --alma-border: #233244;
+      --alma-text-main: #e9f0f7;
+      --alma-text-muted: #9fb1c4;
+      --alma-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      --alma-shadow-hover: 0 16px 36px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Escalado base accesible para botones de tamaño de texto */
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--alma-text-main);
+      background-color: var(--alma-surface);
+      transition: background-color 0.25s ease, color 0.25s ease;
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, h4, h5, h6, .navbar-brand {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    /* Barra superior institucional y de accesibilidad */
+    .top-utility-bar {
+      background-color: #072744;
+      color: #e6eff8;
+      font-size: 0.85rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    [data-bs-theme="dark"] .top-utility-bar {
+      background-color: #060a0f;
+      border-bottom-color: var(--alma-border);
+    }
+
+    .a11y-btn {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 0.375rem;
+      transition: all 0.2s ease;
+    }
+
+    .a11y-btn:hover, .a11y-btn.active {
+      background: #ffffff;
+      color: #072744;
+      border-color: #ffffff;
+    }
+
+    /* Navbar */
+    .navbar-alma {
+      background-color: var(--alma-surface);
+      border-bottom: 1px solid var(--alma-border);
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.03);
+      transition: background-color 0.25s ease;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      background: linear-gradient(135deg, #0a365c 0%, #0e7c7b 100%);
+      color: #ffffff;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      box-shadow: 0 4px 12px rgba(14, 124, 123, 0.25);
+    }
+
+    .nav-link {
+      font-weight: 500;
+      color: var(--alma-text-main);
+      padding: 0.5rem 0.9rem !important;
+      border-radius: 0.5rem;
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--alma-secondary);
+      background-color: var(--alma-secondary-soft);
+    }
+
+    /* Botones Corporativos */
+    .btn-alma-primary {
+      background-color: #0a365c;
+      border-color: #0a365c;
+      color: #ffffff;
+      font-weight: 600;
+      padding: 0.65rem 1.4rem;
+      border-radius: 0.6rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-alma-primary:hover {
+      background-color: #072744;
+      border-color: #072744;
+      color: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(10, 54, 92, 0.25);
+    }
+
+    [data-bs-theme="dark"] .btn-alma-primary {
+      background-color: #2ec4b6;
+      border-color: #2ec4b6;
+      color: #08121a;
+    }
+
+    [data-bs-theme="dark"] .btn-alma-primary:hover {
+      background-color: #4ad7c9;
+      border-color: #4ad7c9;
+      color: #08121a;
+    }
+
+    .btn-alma-outline {
+      border: 1.5px solid var(--alma-border);
+      color: var(--alma-text-main);
+      font-weight: 600;
+      padding: 0.65rem 1.4rem;
+      border-radius: 0.6rem;
+      background: transparent;
+      transition: all 0.2s ease;
+    }
+
+    .btn-alma-outline:hover {
+      border-color: var(--alma-secondary);
+      color: var(--alma-secondary);
+      background-color: var(--alma-secondary-soft);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(180deg, var(--alma-surface-alt) 0%, var(--alma-surface) 100%);
+      padding: 4.5rem 0 4rem;
+      border-bottom: 1px solid var(--alma-border);
+    }
+
+    .badge-clinical {
+      background-color: var(--alma-secondary-soft);
+      color: var(--alma-secondary);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 50rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .hero-card-visual {
+      background-color: var(--alma-surface);
+      border: 1px solid var(--alma-border);
+      border-radius: 1.25rem;
+      box-shadow: var(--alma-shadow);
+      overflow: hidden;
+    }
+
+    .hero-visual-banner {
+      background: linear-gradient(135deg, #0a365c 0%, #0e7c7b 100%);
+      color: #ffffff;
+      padding: 2.25rem 2rem;
+      position: relative;
+    }
+
+    /* Tarjetas de Prestaciones */
+    .section-alt {
+      background-color: var(--alma-surface-alt);
+    }
+
+    .service-card {
+      background-color: var(--alma-surface);
+      border: 1px solid var(--alma-border);
+      border-radius: 1rem;
+      padding: 1.65rem;
+      height: 100%;
+      box-shadow: var(--alma-shadow);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--alma-shadow-hover);
+      border-color: var(--alma-secondary);
+    }
+
+    .service-icon-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background-color: var(--alma-secondary-soft);
+      color: var(--alma-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .specialist-tag {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--alma-primary);
+      background-color: rgba(10, 54, 92, 0.07);
+      padding: 0.25rem 0.65rem;
+      border-radius: 0.4rem;
+      display: inline-block;
+      margin-bottom: 0.65rem;
+    }
+
+    [data-bs-theme="dark"] .specialist-tag {
+      background-color: rgba(77, 163, 255, 0.14);
+    }
+
+    /* Bloque Compromiso */
+    .commitment-box {
+      background: linear-gradient(135deg, #0a365c 0%, #0d4b7a 60%, #0e7c7b 100%);
+      color: #ffffff;
+      border-radius: 1.35rem;
+      padding: 3rem 2.5rem;
+      box-shadow: var(--alma-shadow);
+    }
+
+    /* Tarjetas Equipo */
+    .team-card {
+      background-color: var(--alma-surface);
+      border: 1px solid var(--alma-border);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      height: 100%;
+      transition: border-color 0.2s ease;
+    }
+
+    .team-card:hover {
+      border-color: var(--alma-secondary);
+    }
+
+    .avatar-initials {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0a365c, #0e7c7b);
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Footer */
+    .footer-alma {
+      background-color: #072744;
+      color: #d6e4f0;
+      padding-top: 3.5rem;
+      padding-bottom: 2rem;
+    }
+
+    [data-bs-theme="dark"] .footer-alma {
+      background-color: #060a0f;
+      border-top: 1px solid var(--alma-border);
+    }
+
+    .footer-alma a {
+      color: #b8cde0;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer-alma a:hover {
+      color: #ffffff;
+    }
+
+    /* Botón flotante WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background-color: #198754;
+      color: #ffffff;
+      border-radius: 50rem;
+      padding: 0.75rem 1.25rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(25, 135, 84, 0.35);
+      z-index: 1040;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #157347;
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra Superior Institucional & Controles de Accesibilidad -->
+  <div class="top-utility-bar py-2">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div class="d-flex flex-wrap align-items-center gap-3">
+        <span><i class="bi bi-geo-alt-fill text-info me-1"></i> Av. Ortúzar #480, Pichilemu</span>
+        <span class="d-none d-md-inline"><i class="bi bi-clock me-1"></i> Lun a Vie: 08:30 – 19:30 | Sáb: 09:00 – 14:00</span>
+      </div>
+
+      <!-- Controles de Accesibilidad (Tamaño de Texto + Modo Noche) -->
+      <div class="d-flex align-items-center gap-2 ms-auto" role="region" aria-label="Herramientas de accesibilidad visual">
+        <span class="small text-white-50 d-none d-sm-inline me-1">Accesibilidad:</span>
+        <div class="btn-group" role="group" aria-label="Control de tamaño de texto">
+          <button type="button" class="a11y-btn" id="btnFontDecrease" title="Reducir tamaño de texto" aria-label="Reducir tamaño de texto">A-</button>
+          <button type="button" class="a11y-btn active" id="btnFontReset" title="Tamaño de texto normal" aria-label="Tamaño de texto normal">A</button>
+          <button type="button" class="a11y-btn" id="btnFontIncrease" title="Aumentar tamaño de texto" aria-label="Aumentar tamaño de texto">A+</button>
+        </div>
+        <button type="button" class="a11y-btn d-inline-flex align-items-center gap-1" id="btnThemeToggle" aria-pressed="false" title="Alternar modo noche">
+          <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+          <span id="themeLabel">Modo Noche</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegación Principal -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-alma py-3" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 m-0" href="#inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <i class="bi bi-heart-pulse-fill"></i>
+          </span>
+          <div>
+            <span class="fw-bold d-block lh-1" style="color: var(--alma-primary); font-size: 1.25rem;">Centro Médico Alma</span>
+            <small class="text-uppercase fw-semibold d-block" style="font-size: 0.7rem; letter-spacing: 0.08em; color: var(--alma-secondary);">Salud Integral · Pichilemu</small>
+          </div>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarAlma" aria-controls="navbarAlma" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarAlma">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-1">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#prestaciones">Prestaciones</a></li>
+            <li class="nav-item"><a class="nav-link" href="#especialistas">Especialistas</a></li>
+            <li class="nav-item"><a class="nav-link" href="#compromiso">Nuestro Compromiso</a></li>
+            <li class="nav-item"><a class="nav-link" href="#ubicacion">Ubicación y Contacto</a></li>
+          </ul>
+          <div class="d-flex gap-2">
+            <button type="button" class="btn btn-alma-primary" data-bs-toggle="modal" data-bs-target="#modalAgendar">
+              <i class="bi bi-calendar2-check me-2"></i>Agendar Hora
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <div class="badge-clinical mb-3">
+              <i class="bi bi-shield-check"></i>
+              <span>Atención Clínica Certificada en Pichilemu</span>
+            </div>
+            <h1 class="display-5 fw-bold mb-3" style="color: var(--alma-primary);">
+              En nuestro Centro Médico encontrarás atención integral para ti y tu familia.
+            </h1>
+            <p class="lead mb-4" style="color: var(--alma-text-muted);">
+              Reunimos medicina general, especialidades terapéuticas, salud preventiva y toma de exámenes en un solo lugar, con un equipo multidisciplinario enfocado en tu bienestar físico y emocional.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <button type="button" class="btn btn-alma-primary btn-lg" data-bs-toggle="modal" data-bs-target="#modalAgendar">
+                <i class="bi bi-calendar-plus me-2"></i>Agenda tu hora hoy
+              </button>
+              <a href="#prestaciones" class="btn btn-alma-outline btn-lg">
+                Ver prestaciones disponibles
+              </a>
+            </div>
+
+            <!-- Indicadores de confianza -->
+            <div class="row g-3 pt-2 border-top" style="border-color: var(--alma-border) !important;">
+              <div class="col-4">
+                <div class="fw-bold fs-5" style="color: var(--alma-secondary);">+9 Áreas</div>
+                <small style="color: var(--alma-text-muted);">Especialidades clínicas</small>
+              </div>
+              <div class="col-4">
+                <div class="fw-bold fs-5" style="color: var(--alma-secondary);">Fonasa / Part.</div>
+                <small style="color: var(--alma-text-muted);">Bonos y reembolsos</small>
+              </div>
+              <div class="col-4">
+                <div class="fw-bold fs-5" style="color: var(--alma-secondary);">Pichilemu</div>
+                <small style="color: var(--alma-text-muted);">Atención centralizada</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tarjeta Resumen de Atención -->
+          <div class="col-lg-5">
+            <div class="hero-card-visual">
+              <div class="hero-visual-banner">
+                <span class="badge bg-white text-dark mb-2 fw-semibold">Reserva Rápida Online</span>
+                <h2 class="h4 fw-bold mb-1">Cuida tu salud con nosotros</h2>
+                <p class="mb-0 small text-white-50">Selecciona tu especialidad y coordina tu atención sin filas ni esperas innecesarias.</p>
+              </div>
+              <div class="p-4">
+                <ul class="list-unstyled mb-4 d-grid gap-3">
+                  <li class="d-flex align-items-start gap-3">
+                    <i class="bi bi-check-circle-fill fs-5" style="color: var(--alma-secondary);"></i>
+                    <div>
+                      <strong class="d-block">Medicina Integral y Preventiva</strong>
+                      <small style="color: var(--alma-text-muted);">Evaluación diagnóstica completa para niños, adultos y personas mayores.</small>
+                    </div>
+                  </li>
+                  <li class="d-flex align-items-start gap-3">
+                    <i class="bi bi-check-circle-fill fs-5" style="color: var(--alma-secondary);"></i>
+                    <div>
+                      <strong class="d-block">Equipo Multidisciplinario</strong>
+                      <small style="color: var(--alma-text-muted);">Coordinación directa entre médicos, kinesiólogos, fonoaudióloga, matrona y más.</small>
+                    </div>
+                  </li>
+                  <li class="d-flex align-items-start gap-3">
+                    <i class="bi bi-check-circle-fill fs-5" style="color: var(--alma-secondary);"></i>
+                    <div>
+                      <strong class="d-block">Toma de Exámenes y Controles</strong>
+                      <small style="color: var(--alma-text-muted);">Procedimientos clínicos seguros con entrega oportuna de resultados.</small>
+                    </div>
+                  </li>
+                </ul>
+                <button type="button" class="btn btn-alma-primary w-100" data-bs-toggle="modal" data-bs-target="#modalAgendar">
+                  Solicitar Hora de Atención <i class="bi bi-arrow-right ms-1"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Prestaciones Disponibles -->
+    <section id="prestaciones" class="py-5 section-alt">
+      <div class="container py-3">
+        <div class="text-center max-w-75 mx-auto mb-5">
+          <span class="badge-clinical mb-2"><i class="bi bi-clipboard2-pulse"></i> Cartera de Servicios</span>
+          <h2 class="fw-bold display-6" style="color: var(--alma-primary);">Prestaciones Disponibles</h2>
+          <p class="mx-auto" style="max-width: 650px; color: var(--alma-text-muted);">
+            Contamos con atención clínica especializada y procedimientos diagnósticos diseñados para acompañar cada etapa de la vida de tu familia.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- 1. Medicina General e Integral -->
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="service-icon-box" aria-hidden="true"><i class="bi bi-heart-pulse"></i></div>
+              <span class="specialist-tag">Médico General · Medicina Integral</span>
+              <h3 class="h5 fw-bold mb-2">Medicina General</h3>
+              <p class="mb-4 flex-grow-1" style="color: var(--alma-text-muted);">
+                Consultas médicas de morbilidad, chequeos preventivos anuales, manejo de patologías crónicas y derivación oportuna con enfoque de medicina integral.
+              </p>
+              <button type="button" class="btn btn-alma-outline btn-sm align-self-start" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-especialidad="Medicina General">
+                Agendar consulta <i class="bi bi-chevron-right ms-1"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- 2. Kinesiología -->
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="service-icon-box" aria-hidden="true"><i class="bi bi-person-walking"></i></div>
+              <span class="specialist-tag">Kinesiólogo y Kinesióloga</span>
+              <h3 class="h5 fw-bold mb-2">Kinesiología</h3>
+              <p class="mb-4 flex-grow-1" style="color: var(--alma-text-muted);">
+                Rehabilitación traumatológica, kinesiología respiratoria adulto e infantil, recuperación deportiva y manejo del dolor musculoesquelético.
+              </p>
+              <button type="button" class="btn btn-alma-outline btn-sm align-self-start" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-especialidad="Kinesiología">
+                Agendar sesión <i class="bi bi-chevron-right ms-1"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- 3. Fonoaudiología -->
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="service-icon-box" aria-hidden="true"><i class="bi bi-chat-square-heart"></i></div>
+              <span class="specialist-tag">Fonoaudióloga</span>
+              <h3 class="h5 fw-bold mb-2">Fonoaudiología</h3>
+              <p class="mb-4 flex-grow-1" style="color: var(--alma-text-muted);">
+                Evaluación y terapia del lenguaje infantil, trastornos de la comunicación, rehabilitación vocal, deglución y estimulación temprana.
+              </p>
+              <button type="button" class="btn btn-alma-outline btn-sm align-self-start" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-especialidad="Fonoaudiología">
+                Agendar evaluación <i class="bi bi-chevron-right ms-1"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- 4. Matrona -->
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="service-icon-box" aria-hidden="true"><i class="bi bi-gender-female"></i></div>
+              <span class="specialist-tag">Matrona · Salud Sexual y Reproductiva</span>
+              <h3 class="h5 fw-bold mb-2">Matrona</h3>
+              <p class="mb-4 flex-grow-1" style="color: var(--alma-text-muted);">
+                Control ginecológico preventivo, toma de PAP, consejería en planificación familiar, control prenatal y acompañamiento integral de la mujer.
+              </p>
+              <button type="button" class="btn btn-alma-outline btn-sm align-self-start" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-especialidad="Matrona">
+                Agendar control <i class="bi bi-chevron-right ms-1"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- 5. Nutrición -->
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="service-icon-box" aria-hidden="true"><i class="bi bi-apple"></i></div>
+              <span class="specialist-tag">Nutricionista</span>
+              <h3 class="h5 fw-bold mb-2">Nutrición</h3>
+              <p class="mb-4 flex-grow-1" style="color: var(--alma-text-muted);">
+                Planes de alimentación personalizados, control de peso saludable, nutrición clínica para diabetes e hipertensión y educación alimentaria familiar.
+              </p>
+              <button type="button" class="btn btn-alma-outline btn-sm align-self-start" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-especialidad="Nutrición">
+                Agendar consulta <i class="bi bi-chevron-right ms-1"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- 6. Psicología -->
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="service-icon-box" aria-hidden="true"><i class="bi bi-brightness-high"></i></div>
+              <span class="specialist-tag">Psicólogo / Psicóloga Clínica</span>
+              <h3 class="h5 fw-bold mb-2">Psicología</h3>
+              <p class="mb-4 flex-grow-1" style="color: var(--alma-text-muted);">
+                Psicoterapia individual para niños, adolescentes y adultos. Manejo de ansiedad, estrés, acompañamiento emocional y bienestar familiar.
+              </p>
+              <button type="button" class="btn btn-alma-outline btn-sm align-self-start" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-especialidad="Psicología">
+                Agendar sesión <i class="bi bi-chevron-right ms-1"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- 7. Terapia Ocupacional -->
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="service-icon-box" aria-hidden="true"><i class="bi bi-puzzle"></i></div>
+              <span class="specialist-tag">Terapeuta Ocupacional</span>
+              <h3 class="h5 fw-bold mb-2">Terapia Ocupacional</h3>
+              <p class="mb-4 flex-grow-1" style="color: var(--alma-text-muted);">
+                Integración sensorial infantojuvenil, desarrollo de autonomía en actividades diarias, rehabilitación funcional y apoyo en neurodesarrollo.
+              </p>
+              <button type="button" class="btn btn-alma-outline btn-sm align-self-start" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-especialidad="Terapia Ocupacional">
+                Agendar evaluación <i class="bi bi-chevron-right ms-1"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- 8. Podología -->
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="service-icon-box" aria-hidden="true"><i class="bi bi-bandaid"></i></div>
+              <span class="specialist-tag">Podólogo / Podóloga Clínica</span>
+              <h3 class="h5 fw-bold mb-2">Podología</h3>
+              <p class="mb-4 flex-grow-1" style="color: var(--alma-text-muted);">
+                Atención podológica clínica integral, cuidado especializado de pie diabético, tratamiento de onicocriptosis y prevención de afecciones plantares.
+              </p>
+              <button type="button" class="btn btn-alma-outline btn-sm align-self-start" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-especialidad="Podología">
+                Agendar atención <i class="bi bi-chevron-right ms-1"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- 9. Toma de Exámenes, Controles y Evaluaciones -->
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="service-icon-box" aria-hidden="true"><i class="bi bi-eyedropper"></i></div>
+              <span class="specialist-tag">Procedimientos y Diagnóstico</span>
+              <h3 class="h5 fw-bold mb-2">Toma de Exámenes, Controles y Evaluaciones</h3>
+              <p class="mb-4 flex-grow-1" style="color: var(--alma-text-muted);">
+                Toma de muestras de laboratorio clínico, control de signos vitales, electrocardiogramas, curaciones y evaluaciones preventivas integrales.
+              </p>
+              <button type="button" class="btn btn-alma-outline btn-sm align-self-start" data-bs-toggle="modal" data-bs-target="#modalAgendar" data-especialidad="Toma de Exámenes / Controles">
+                Agendar hora <i class="bi bi-chevron-right ms-1"></i>
+              </button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Nuestro Compromiso -->
+    <section id="compromiso" class="py-5">
+      <div class="container py-2">
+        <div class="commitment-box">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="badge bg-white text-dark mb-3 px-3 py-2 fw-semibold">Sello Centro Médico Alma</span>
+              <h2 class="display-6 fw-bold mb-3">
+                Nuestro compromiso es brindarte una atención cercana, profesional y de calidad.
+              </h2>
+              <p class="lead mb-0 text-white-50">
+                En Pichilemu trabajamos con protocolos clínicos rigurosos y un trato humano cálido, escuchando cada necesidad de nuestros pacientes para entregar soluciones claras, éticas y oportunas.
+              </p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <button type="button" class="btn btn-light btn-lg fw-bold px-4 py-3 text-dark shadow" data-bs-toggle="modal" data-bs-target="#modalAgendar">
+                <i class="bi bi-calendar2-heart me-2 text-primary"></i>Agenda tu hora
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Equipo de Especialistas -->
+    <section id="especialistas" class="py-5 section-alt">
+      <div class="container py-3">
+        <div class="d-flex flex-wrap justify-content-between align-items-end mb-5 gap-3">
+          <div>
+            <span class="badge-clinical mb-2"><i class="bi bi-people-fill"></i> Cuerpo Clínico</span>
+            <h2 class="fw-bold display-6 mb-0" style="color: var(--alma-primary);">Nuestros Especialistas</h2>
+          </div>
+          <p class="mb-0" style="max-width: 480px; color: var(--alma-text-muted);">
+            Profesionales titulados e inscritos en la Superintendencia de Salud, comprometidos con la medicina integral en Pichilemu.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="team-card">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="avatar-initials">DR</div>
+                <div>
+                  <h3 class="h6 fw-bold mb-0">Dr. Sebastián Valenzuela</h3>
+                  <small style="color: var(--alma-secondary); font-weight: 600;">Médico General · Medicina Integral</small>
+                </div>
+              </div>
+              <p class="small mb-0" style="color: var(--alma-text-muted);">Enfoque en salud familiar, medicina preventiva y control de pacientes crónicos.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="team-card">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="avatar-initials">KL</div>
+                <div>
+                  <h3 class="h6 fw-bold mb-0">Klgo. Martín Riquelme &amp; Klga. Camila Soto</h3>
+                  <small style="color: var(--alma-secondary); font-weight: 600;">Kinesiólogo y Kinesióloga</small>
+                </div>
+              </div>
+              <p class="small mb-0" style="color: var(--alma-text-muted);">Rehabilitación física integral, terapia respiratoria y recuperación funcional.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="team-card">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="avatar-initials">FN</div>
+                <div>
+                  <h3 class="h6 fw-bold mb-0">Flga. Valentina Paredes</h3>
+                  <small style="color: var(--alma-secondary); font-weight: 600;">Fonoaudióloga</small>
+                </div>
+              </div>
+              <p class="small mb-0" style="color: var(--alma-text-muted);">Especialista en lenguaje infantil, comunicación, voz y deglución.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="team-card">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="avatar-initials">MT</div>
+                <div>
+                  <h3 class="h6 fw-bold mb-0">Mat. Francisca Muñoz</h3>
+                  <small style="color: var(--alma-secondary); font-weight: 600;">Matrona</small>
+                </div>
+              </div>
+              <p class="small mb-0" style="color: var(--alma-text-muted);">Salud integral de la mujer, controles preventivos y acompañamiento maternal.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="team-card">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="avatar-initials">NT</div>
+                <div>
+                  <h3 class="h6 fw-bold mb-0">Nut. Daniela Contreras</h3>
+                  <small style="color: var(--alma-secondary); font-weight: 600;">Nutricionista</small>
+                </div>
+              </div>
+              <p class="small mb-0" style="color: var(--alma-text-muted);">Nutrición clínica, hábitos sostenibles y pautas adaptadas a cada etapa de vida.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="team-card">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="avatar-initials">TO</div>
+                <div>
+                  <h3 class="h6 fw-bold mb-0">T.O. Javiera Herrera</h3>
+                  <small style="color: var(--alma-secondary); font-weight: 600;">Terapeuta Ocupacional</small>
+                </div>
+              </div>
+              <p class="small mb-0" style="color: var(--alma-text-muted);">Integración sensorial, desarrollo infantil y autonomía en la vida diaria.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="team-card">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="avatar-initials">PS</div>
+                <div>
+                  <h3 class="h6 fw-bold mb-0">Ps. Rodrigo Méndez &amp; Pod. Claudia Vera</h3>
+                  <small style="color: var(--alma-secondary); font-weight: 600;">Psicología y Podología Clínica</small>
+                </div>
+              </div>
+              <p class="small mb-0" style="color: var(--alma-text-muted);">Atención integral en salud mental, bienestar emocional y cuidado podológico.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Ubicación y Contacto -->
+    <section id="ubicacion" class="py-5">
+      <div class="container py-3">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-5">
+            <div class="service-card justify-content-between">
+              <div>
+                <span class="badge-clinical mb-2"><i class="bi bi-geo-alt"></i> Encuéntranos en Pichilemu</span>
+                <h2 class="h3 fw-bold mb-3" style="color: var(--alma-primary);">Ubicación y Horarios</h2>
+                <p style="color: var(--alma-text-muted);">
+                  Estamos ubicados en un punto céntrico y de fácil acceso en Pichilemu, con instalaciones cómodas y accesibles para toda la familia.
+                </p>
+
+                <ul class="list-unstyled d-grid gap-3 my-4">
+                  <li class="d-flex gap-3">
+                    <i class="bi bi-pin-map-fill fs-5" style="color: var(--alma-secondary);"></i>
+                    <div>
+                      <strong class="d-block">Dirección</strong>
+                      <span style="color: var(--alma-text-muted);">Av. Ortúzar #480, Pichilemu, Región de O'Higgins</span>
+                    </div>
+                  </li>
+                  <li class="d-flex gap-3">
+                    <i class="bi bi-telephone-fill fs-5" style="color: var(--alma-secondary);"></i>
+                    <div>
+                      <strong class="d-block">Teléfono y WhatsApp</strong>
+                      <span style="color: var(--alma-text-muted);">+56 9 8765 4321</span>
+                    </div>
+                  </li>
+                  <li class="d-flex gap-3">
+                    <i class="bi bi-clock-fill fs-5" style="color: var(--alma-secondary);"></i>
+                    <div>
+                      <strong class="d-block">Horario de Atención</strong>
+                      <span style="color: var(--alma-text-muted);">Lunes a Viernes: 08:30 a 19:30 hrs.<br>Sábados: 09:00 a 14:00 hrs.</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <button type="button" class="btn btn-alma-primary w-100" data-bs-toggle="modal" data-bs-target="#modalAgendar">
+                <i class="bi bi-calendar-check me-2"></i>Reservar Hora Ahora
+              </button>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="hero-card-visual h-100 d-flex flex-column">
+              <div class="p-3 border-bottom d-flex justify-content-between align-items-center" style="border-color: var(--alma-border) !important;">
+                <span class="fw-semibold small"><i class="bi bi-map me-2 text-primary"></i>Mapa Referencial · Centro de Pichilemu</span>
+                <span class="badge bg-success-subtle text-success">Estacionamiento Cercano</span>
+              </div>
+              <div class="flex-grow-1" style="min-height: 320px;">
+                <iframe
+                  title="Ubicación Centro Médico Alma en Pichilemu"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=-72.0155%2C-34.3925%2C-71.9955%2C-34.3805&amp;layer=mapnik&amp;marker=-34.3865%2C-72.0055"
+                  style="width: 100%; height: 100%; min-height: 320px; border: 0;"
+                  loading="lazy">
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Institucional -->
+  <footer class="footer-alma">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-5">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="brand-mark"><i class="bi bi-heart-pulse-fill"></i></span>
+            <span class="fw-bold fs-5 text-white">Centro Médico Alma</span>
+          </div>
+          <p class="small mb-3">
+            En nuestro Centro Médico encontrarás atención integral para ti y tu familia. Nuestro compromiso es brindarte una atención cercana, profesional y de calidad en Pichilemu.
+          </p>
+          <span class="badge bg-info text-dark">Sitio Demo Corporativo</span>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="h6 fw-bold text-white mb-3">Especialidades</h4>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="#prestaciones">Medicina General e Integral</a></li>
+            <li><a href="#prestaciones">Kinesiología y Fonoaudiología</a></li>
+            <li><a href="#prestaciones">Matrona y Nutrición</a></li>
+            <li><a href="#prestaciones">Psicología y Terapia Ocupacional</a></li>
+            <li><a href="#prestaciones">Podología y Toma de Exámenes</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <h4 class="h6 fw-bold text-white mb-3">Contacto Directo</h4>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><i class="bi bi-geo-alt me-2 text-info"></i>Av. Ortúzar #480, Pichilemu</li>
+            <li><i class="bi bi-whatsapp me-2 text-info"></i>+56 9 8765 4321</li>
+            <li><i class="bi bi-envelope me-2 text-info"></i>contacto@centromedicoalma.cl</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-3 d-flex flex-wrap justify-content-between align-items-center small text-white-50 gap-2">
+        <span>&copy; 2026 Centro Médico Alma Pichilemu. Todos los derechos reservados.</span>
+        <span>Atención integral para ti y tu familia.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante de WhatsApp -->
+  <a href="https://wa.me/56987654321?text=Hola%20Centro%20M%C3%A9dico%20Alma%2C%20quisiera%20agendar%20una%20hora." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Agendar hora por WhatsApp">
+    <i class="bi bi-whatsapp fs-5"></i>
+    <span>Agendar por WhatsApp</span>
+  </a>
+
+  <!-- Modal Interactivo de Reserva de Hora -->
+  <div class="modal fade" id="modalAgendar" tabindex="-1" aria-labelledby="modalAgendarLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content" style="background-color: var(--alma-surface); color: var(--alma-text-main); border-color: var(--alma-border);">
+        <div class="modal-header border-bottom" style="border-color: var(--alma-border) !important;">
+          <div>
+            <h3 class="modal-title h5 fw-bold" id="modalAgendarLabel" style="color: var(--alma-primary);">Agenda tu Hora</h3>
+            <small style="color: var(--alma-text-muted);">Centro Médico Alma · Pichilemu</small>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <form id="formReserva">
+          <div class="modal-body d-grid gap-3">
+            <div>
+              <label for="inputNombre" class="form-label fw-semibold small">Nombre completo del paciente</label>
+              <input type="text" class="form-control" id="inputNombre" placeholder="Ej: María José González" required>
+            </div>
+            <div class="row g-2">
+              <div class="col-sm-6">
+                <label for="inputTelefono" class="form-label fw-semibold small">Teléfono / WhatsApp</label>
+                <input type="tel" class="form-control" id="inputTelefono" placeholder="+56 9 1234 5678" required>
+              </div>
+              <div class="col-sm-6">
+                <label for="inputPrevision" class="form-label fw-semibold small">Previsión</label>
+                <select class="form-select" id="inputPrevision">
+                  <option value="Fonasa">Fonasa</option>
+                  <option value="Isapre">Isapre</option>
+                  <option value="Particular">Particular</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="selectEspecialidad" class="form-label fw-semibold small">Prestación o Especialista</label>
+              <select class="form-select" id="selectEspecialidad" required>
+                <option value="">Selecciona una prestación...</option>
+                <option value="Medicina General">Medicina General / Medicina Integral</option>
+                <option value="Kinesiología">Kinesiología (Kinesiólogo / Kinesióloga)</option>
+                <option value="Fonoaudiología">Fonoaudiología (Fonoaudióloga)</option>
+                <option value="Matrona">Matrona</option>
+                <option value="Nutrición">Nutrición (Nutricionista)</option>
+                <option value="Psicología">Psicología</option>
+                <option value="Terapia Ocupacional">Terapia Ocupacional (Terapeuta Ocupacional)</option>
+                <option value="Podología">Podología</option>
+                <option value="Toma de Exámenes / Controles">Toma de Exámenes, Controles y Evaluaciones</option>
+              </select>
+            </div>
+            <div>
+              <label for="inputFecha" class="form-label fw-semibold small">Fecha preferente</label>
+              <input type="date" class="form-control" id="inputFecha" required>
+            </div>
+            <div id="reservaFeedback" class="alert alert-success d-none mb-0 small" role="alert"></div>
+          </div>
+          <div class="modal-footer border-top" style="border-color: var(--alma-border) !important;">
+            <button type="button" class="btn btn-alma-outline" data-bs-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-alma-primary">
+              <i class="bi bi-whatsapp me-1"></i> Confirmar Solicitud
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3.3 Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Lógica de Accesibilidad (Tamaño de Texto + Modo Noche) y Agendamiento -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const htmlEl = document.documentElement;
+
+      // 1. Control de Tamaño de Texto (Escalado REM)
+      const btnDecrease = document.getElementById('btnFontDecrease');
+      const btnReset = document.getElementById('btnFontReset');
+      const btnIncrease = document.getElementById('btnFontIncrease');
+
+      const fontSizes = [14, 16, 18, 20]; // px base
+      let currentFontIndex = parseInt(localStorage.getItem('alma_font_index') || '1', 10);
+
+      function applyFontSize(index) {
+        currentFontIndex = Math.max(0, Math.min(fontSizes.length - 1, index));
+        htmlEl.style.fontSize = fontSizes[currentFontIndex] + 'px';
+        localStorage.setItem('alma_font_index', currentFontIndex);
+
+        [btnDecrease, btnReset, btnIncrease].forEach(btn => btn.classList.remove('active'));
+        if (currentFontIndex === 0) btnDecrease.classList.add('active');
+        else if (currentFontIndex === 1) btnReset.classList.add('active');
+        else btnIncrease.classList.add('active');
+      }
+
+      btnDecrease.addEventListener('click', () => applyFontSize(currentFontIndex - 1));
+      btnReset.addEventListener('click', () => applyFontSize(1));
+      btnIncrease.addEventListener('click', () => applyFontSize(currentFontIndex + 1));
+      applyFontSize(currentFontIndex);
+
+      // 2. Control de Modo Noche / Modo Claro
+      const btnThemeToggle = document.getElementById('btnThemeToggle');
+      const themeIcon = document.getElementById('themeIcon');
+      const themeLabel = document.getElementById('themeLabel');
+
+      function applyTheme(theme) {
+        htmlEl.setAttribute('data-bs-theme', theme);
+        localStorage.setItem('alma_theme', theme);
+        const isDark = theme === 'dark';
+        btnThemeToggle.setAttribute('aria-pressed', isDark);
+        btnThemeToggle.classList.toggle('active', isDark);
+        themeIcon.className = isDark ? 'bi bi-sun-fill' : 'bi bi-moon-stars-fill';
+        themeLabel.textContent = isDark ? 'Modo Día' : 'Modo Noche';
+      }
+
+      const savedTheme = localStorage.getItem('alma_theme') || 'light';
+      applyTheme(savedTheme);
+
+      btnThemeToggle.addEventListener('click', () => {
+        const nextTheme = htmlEl.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+        applyTheme(nextTheme);
+      });
+
+      // 3. Preselección de especialidad al abrir modal desde una tarjeta
+      const modalAgendar = document.getElementById('modalAgendar');
+      const selectEspecialidad = document.getElementById('selectEspecialidad');
+
+      modalAgendar.addEventListener('show.bs.modal', (event) => {
+        const triggerBtn = event.relatedTarget;
+        const especialidad = triggerBtn ? triggerBtn.getAttribute('data-especialidad') : null;
+        if (especialidad) {
+          selectEspecialidad.value = especialidad;
+        }
+      });
+
+      // 4. Simulación funcional de envío de reserva para demostración
+      const formReserva = document.getElementById('formReserva');
+      const reservaFeedback = document.getElementById('reservaFeedback');
+
+      formReserva.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nombre = document.getElementById('inputNombre').value.trim();
+        const esp = selectEspecialidad.value;
+        const fecha = document.getElementById('inputFecha').value;
+
+        reservaFeedback.innerHTML = `<strong>¡Solicitud registrada, ${nombre}!</strong> Hemos pre-agendado tu hora para <strong>${esp}</strong> el día <strong>${fecha}</strong>. En producción esto redirige directo a WhatsApp o agenda médica.`;
+        reservaFeedback.classList.remove('d-none');
+      });
+    });
+  </script>
+</body>
+</html>
